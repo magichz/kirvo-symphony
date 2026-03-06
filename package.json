@@ -1,0 +1,22 @@
+{
+  "name": "kirvo-symphony",
+  "version": "0.1.0",
+  "description": "Autonomous TypeScript daemon that polls Linear for tickets and dispatches Claude Code agents",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "start": "tsx src/index.ts",
+    "start:dry": "tsx src/index.ts --dry-run",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": ["linear", "claude", "automation", "orchestration"],
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
